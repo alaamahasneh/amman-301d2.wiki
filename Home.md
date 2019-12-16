@@ -51,3 +51,18 @@ we can use .on() method to handel all event.
 
  Pair Programming : 
 Thats mean share the work in 2 people , and there's many useful for that , work in pair allows you to sharing idea with other, to respect others and to accept others. 
+_______________________________________________________________________________________________________________________
+
+ Handlebars: its  templating engine which is popular and clear , and its based on Mustache template language.
+-How to add it to our project :
+there's two link depend on it if from CDN or from file.
+-Who to write  Templates:
+by using <script> tag .
+-about Expression : 
+any expression you write it its shown as HTML tag.
+you should not that : Handlebars doesn't allow you to write JavaScript directly within templates.
+-Helper : 
+you can access it by using it an expression {{helperName}};
+- Block helpers:
+you can  create a block helper by using another time 
+  
